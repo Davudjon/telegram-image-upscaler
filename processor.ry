@@ -1,0 +1,10 @@
+# Тут должна быть логика улучшения фото с помощью Real-ESRGAN и GFPGAN
+# Для упрощения пока сделаем заглушку, которая просто копирует файл
+
+import shutil
+import os
+
+def enhance_image(input_path: str) -> str:
+    output_path = input_path.replace(".jpg", "_enhanced.jpg")
+    shutil.copy(input_path, output_path)
+    return output_path
